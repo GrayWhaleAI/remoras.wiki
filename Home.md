@@ -14,4 +14,4 @@ boilerplate needed to create and manage Genius projects. You can dynamically cre
 1. [Basic Concepts](https://github.com/GrayWhaleAI/remoras/wiki/1.-The-Basics)
 2. [GWManager](https://github.com/GrayWhaleAI/remoras/wiki/2.-GWManager)
 3. Examples:
-    - [Example 1: Simple End to End](https://github.com/GrayWhaleAI/remoras/wiki/3.-Full-Example-1)
+    - [Example 1: Car Dataset](https://github.com/GrayWhaleAI/remoras/wiki/3.-Full-Example-1)
